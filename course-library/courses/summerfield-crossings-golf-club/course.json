@@ -202,7 +202,8 @@
         "Gold": 370,
         "Black": 343,
         "Silver": 313
-      }
+      },
+      "map": "summerfield-crossings-golf-club-16"
     },
     {
       "number": 17,
@@ -213,7 +214,8 @@
         "Gold": 428,
         "Black": 397,
         "Silver": 368
-      }
+      },
+      "map": "summerfield-crossings-golf-club-17"
     },
     {
       "number": 18,
@@ -224,8 +226,9 @@
         "Gold": 526,
         "Black": 492,
         "Silver": 467
-      }
+      },
+      "map": "summerfield-crossings-golf-club-18"
     }
   ],
-  "version": 2
+  "version": 3
 }

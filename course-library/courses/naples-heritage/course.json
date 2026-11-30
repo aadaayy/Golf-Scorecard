@@ -32,7 +32,8 @@
         "Gold": 309,
         "Gold/Red": 309,
         "Red": 293
-      }
+      },
+      "map": "naples-heritage-01"
     },
     {
       "number": 2,
@@ -48,7 +49,8 @@
         "Gold": 345,
         "Gold/Red": 302,
         "Red": 302
-      }
+      },
+      "map": "naples-heritage-02"
     },
     {
       "number": 3,
@@ -64,7 +66,8 @@
         "Gold": 453,
         "Gold/Red": 395,
         "Red": 395
-      }
+      },
+      "map": "naples-heritage-03"
     },
     {
       "number": 4,
@@ -80,7 +83,8 @@
         "Gold": 112,
         "Gold/Red": 112,
         "Red": 84
-      }
+      },
+      "map": "naples-heritage-04"
     },
     {
       "number": 5,
@@ -96,7 +100,8 @@
         "Gold": 310,
         "Gold/Red": 310,
         "Red": 281
-      }
+      },
+      "map": "naples-heritage-05"
     },
     {
       "number": 6,
@@ -112,7 +117,8 @@
         "Gold": 289,
         "Gold/Red": 266,
         "Red": 266
-      }
+      },
+      "map": "naples-heritage-06"
     },
     {
       "number": 7,
@@ -128,7 +134,8 @@
         "Gold": 116,
         "Gold/Red": 116,
         "Red": 96
-      }
+      },
+      "map": "naples-heritage-07"
     },
     {
       "number": 8,
@@ -144,7 +151,8 @@
         "Gold": 421,
         "Gold/Red": 365,
         "Red": 365
-      }
+      },
+      "map": "naples-heritage-08"
     },
     {
       "number": 9,
@@ -160,7 +168,8 @@
         "Gold": 287,
         "Gold/Red": 287,
         "Red": 257
-      }
+      },
+      "map": "naples-heritage-09"
     },
     {
       "number": 10,
@@ -176,7 +185,8 @@
         "Gold": 271,
         "Gold/Red": 271,
         "Red": 246
-      }
+      },
+      "map": "naples-heritage-10"
     },
     {
       "number": 11,
@@ -192,7 +202,8 @@
         "Gold": 330,
         "Gold/Red": 280,
         "Red": 280
-      }
+      },
+      "map": "naples-heritage-11"
     },
     {
       "number": 12,
@@ -208,7 +219,8 @@
         "Gold": 119,
         "Gold/Red": 119,
         "Red": 92
-      }
+      },
+      "map": "naples-heritage-12"
     },
     {
       "number": 13,
@@ -224,7 +236,8 @@
         "Gold": 420,
         "Gold/Red": 380,
         "Red": 380
-      }
+      },
+      "map": "naples-heritage-13"
     },
     {
       "number": 14,
@@ -240,7 +253,8 @@
         "Gold": 269,
         "Gold/Red": 269,
         "Red": 249
-      }
+      },
+      "map": "naples-heritage-14"
     },
     {
       "number": 15,
@@ -256,7 +270,8 @@
         "Gold": 110,
         "Gold/Red": 110,
         "Red": 76
-      }
+      },
+      "map": "naples-heritage-15"
     },
     {
       "number": 16,
@@ -272,7 +287,8 @@
         "Gold": 254,
         "Gold/Red": 254,
         "Red": 213
-      }
+      },
+      "map": "naples-heritage-16"
     },
     {
       "number": 17,
@@ -288,7 +304,8 @@
         "Gold": 439,
         "Gold/Red": 404,
         "Red": 404
-      }
+      },
+      "map": "naples-heritage-17"
     },
     {
       "number": 18,
@@ -304,8 +321,9 @@
         "Gold": 307,
         "Gold/Red": 271,
         "Red": 271
-      }
+      },
+      "map": "naples-heritage-18"
     }
   ],
-  "version": 1
+  "version": 2
 }

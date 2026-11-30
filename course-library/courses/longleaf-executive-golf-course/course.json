@@ -20,7 +20,8 @@
         "Blue": 163,
         "Gold": 142,
         "Red": 100
-      }
+      },
+      "map": "longleaf-executive-golf-course-01"
     },
     {
       "number": 2,
@@ -80,7 +81,8 @@
         "Blue": 189,
         "Gold": 159,
         "Red": 78
-      }
+      },
+      "map": "longleaf-executive-golf-course-07"
     },
     {
       "number": 8,
@@ -90,7 +92,8 @@
         "Blue": 167,
         "Gold": 146,
         "Red": 98
-      }
+      },
+      "map": "longleaf-executive-golf-course-08"
     },
     {
       "number": 9,
@@ -100,8 +103,9 @@
         "Blue": 167,
         "Gold": 143,
         "Red": 62
-      }
+      },
+      "map": "longleaf-executive-golf-course-09"
     }
   ],
-  "version": 6
+  "version": 7
 }
