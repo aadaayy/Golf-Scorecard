@@ -20,7 +20,8 @@
         "Blue": 425,
         "White": 379,
         "Red": 300
-      }
+      },
+      "map": "brookridge-golf-country-club-01"
     },
     {
       "number": 2,
@@ -30,7 +31,8 @@
         "Blue": 465,
         "White": 461,
         "Red": 400
-      }
+      },
+      "map": "brookridge-golf-country-club-02"
     },
     {
       "number": 3,
@@ -40,7 +42,8 @@
         "Blue": 175,
         "White": 162,
         "Red": 129
-      }
+      },
+      "map": "brookridge-golf-country-club-03"
     },
     {
       "number": 4,
@@ -193,5 +196,5 @@
       }
     }
   ],
-  "version": 1
+  "version": 2
 }

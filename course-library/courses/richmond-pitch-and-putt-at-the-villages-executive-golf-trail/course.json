@@ -12,7 +12,8 @@
       "number": 1,
       "par": 3,
       "handicap": 2,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-01"
     },
     {
       "number": 2,
@@ -24,43 +25,50 @@
       "number": 3,
       "par": 3,
       "handicap": 6,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-03"
     },
     {
       "number": 4,
       "par": 3,
       "handicap": 8,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-04"
     },
     {
       "number": 5,
       "par": 3,
       "handicap": 10,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-05"
     },
     {
       "number": 6,
       "par": 3,
       "handicap": 12,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-06"
     },
     {
       "number": 7,
       "par": 3,
       "handicap": 14,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-07"
     },
     {
       "number": 8,
       "par": 3,
       "handicap": 16,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-08"
     },
     {
       "number": 9,
       "par": 3,
       "handicap": 18,
-      "yards": {}
+      "yards": {},
+      "map": "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-09"
     },
     {
       "number": 10,
@@ -117,5 +125,5 @@
       "yards": {}
     }
   ],
-  "version": 1
+  "version": 2
 }

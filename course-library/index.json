@@ -1558,7 +1558,7 @@
         "Tee Ii-I": 5089,
         "Tee I": 4952
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/bay-island-at-bonita-bay-club",
       "files": [
         "bay-island-at-bonita-bay-club-01.svg",
@@ -1570,6 +1570,7 @@
         "bay-island-at-bonita-bay-club-07.svg",
         "bay-island-at-bonita-bay-club-08.svg",
         "bay-island-at-bonita-bay-club-09.svg",
+        "bay-island-at-bonita-bay-club-10.svg",
         "bay-island-at-bonita-bay-club-11.svg",
         "bay-island-at-bonita-bay-club-12.svg",
         "bay-island-at-bonita-bay-club-13.svg",
@@ -1580,7 +1581,7 @@
         "bay-island-at-bonita-bay-club-18.svg",
         "course.json"
       ],
-      "bytes": 79972,
+      "bytes": 85034,
       "lat": 26.3522,
       "lng": -81.813653
     },
@@ -3689,12 +3690,15 @@
         "White": 6054,
         "Red": 5054
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/brookridge-golf-country-club",
       "files": [
+        "brookridge-golf-country-club-01.svg",
+        "brookridge-golf-country-club-02.svg",
+        "brookridge-golf-country-club-03.svg",
         "course.json"
       ],
-      "bytes": 3090,
+      "bytes": 14262,
       "lat": 28.545756,
       "lng": -82.491893
     },
@@ -3825,12 +3829,30 @@
         "Silver": 5325,
         "Royal": 4223
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/cabot-citrus-farms-karoo-course",
       "files": [
+        "cabot-citrus-farms-karoo-course-01.svg",
+        "cabot-citrus-farms-karoo-course-02.svg",
+        "cabot-citrus-farms-karoo-course-03.svg",
+        "cabot-citrus-farms-karoo-course-04.svg",
+        "cabot-citrus-farms-karoo-course-05.svg",
+        "cabot-citrus-farms-karoo-course-06.svg",
+        "cabot-citrus-farms-karoo-course-07.svg",
+        "cabot-citrus-farms-karoo-course-08.svg",
+        "cabot-citrus-farms-karoo-course-09.svg",
+        "cabot-citrus-farms-karoo-course-10.svg",
+        "cabot-citrus-farms-karoo-course-11.svg",
+        "cabot-citrus-farms-karoo-course-12.svg",
+        "cabot-citrus-farms-karoo-course-13.svg",
+        "cabot-citrus-farms-karoo-course-14.svg",
+        "cabot-citrus-farms-karoo-course-15.svg",
+        "cabot-citrus-farms-karoo-course-16.svg",
+        "cabot-citrus-farms-karoo-course-17.svg",
+        "cabot-citrus-farms-karoo-course-18.svg",
         "course.json"
       ],
-      "bytes": 4063,
+      "bytes": 143027,
       "lat": 28.68337,
       "lng": -82.479932
     },
@@ -3852,12 +3874,25 @@
         "Tangerine": 6419,
         "Silver": 5422
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/cabot-citrus-farms-the-roost-course",
       "files": [
+        "cabot-citrus-farms-the-roost-course-01.svg",
+        "cabot-citrus-farms-the-roost-course-02.svg",
+        "cabot-citrus-farms-the-roost-course-03.svg",
+        "cabot-citrus-farms-the-roost-course-04.svg",
+        "cabot-citrus-farms-the-roost-course-05.svg",
+        "cabot-citrus-farms-the-roost-course-06.svg",
+        "cabot-citrus-farms-the-roost-course-07.svg",
+        "cabot-citrus-farms-the-roost-course-08.svg",
+        "cabot-citrus-farms-the-roost-course-09.svg",
+        "cabot-citrus-farms-the-roost-course-11.svg",
+        "cabot-citrus-farms-the-roost-course-12.svg",
+        "cabot-citrus-farms-the-roost-course-15.svg",
+        "cabot-citrus-farms-the-roost-course-18.svg",
         "course.json"
       ],
-      "bytes": 3663,
+      "bytes": 74842,
       "lat": 28.68337,
       "lng": -82.479932
     },
@@ -4002,7 +4037,7 @@
         "Blue": 6140,
         "White": 5454
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/calusa-pines-golf-club",
       "files": [
         "calusa-pines-golf-club-01.svg",
@@ -4025,7 +4060,7 @@
         "calusa-pines-golf-club-18.svg",
         "course.json"
       ],
-      "bytes": 111254,
+      "bytes": 111840,
       "lat": 26.263584,
       "lng": -81.666443
     },
@@ -5565,7 +5600,7 @@
         "Green/Red": 4971,
         "Red": 4497
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/colonial-country-club",
       "files": [
         "colonial-country-club-01.svg",
@@ -5588,7 +5623,7 @@
         "colonial-country-club-18.svg",
         "course.json"
       ],
-      "bytes": 124247,
+      "bytes": 124321,
       "lat": 26.600995,
       "lng": -81.790847
     },
@@ -6418,7 +6453,7 @@
         "Tee Iv-Iii": 5985,
         "Tee Iii-Ii": 5275
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/creekside-at-bonita-bay-club",
       "files": [
         "course.json",
@@ -6436,11 +6471,12 @@
         "creekside-at-bonita-bay-club-12.svg",
         "creekside-at-bonita-bay-club-13.svg",
         "creekside-at-bonita-bay-club-14.svg",
+        "creekside-at-bonita-bay-club-15.svg",
         "creekside-at-bonita-bay-club-16.svg",
         "creekside-at-bonita-bay-club-17.svg",
         "creekside-at-bonita-bay-club-18.svg"
       ],
-      "bytes": 86718,
+      "bytes": 91683,
       "lat": 26.3522,
       "lng": -81.813653
     },
@@ -6464,12 +6500,30 @@
         "Red": 5016,
         "Orange": 4220
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/crescent-oaks-country-club",
       "files": [
-        "course.json"
+        "course.json",
+        "crescent-oaks-country-club-01.svg",
+        "crescent-oaks-country-club-02.svg",
+        "crescent-oaks-country-club-03.svg",
+        "crescent-oaks-country-club-04.svg",
+        "crescent-oaks-country-club-05.svg",
+        "crescent-oaks-country-club-06.svg",
+        "crescent-oaks-country-club-07.svg",
+        "crescent-oaks-country-club-08.svg",
+        "crescent-oaks-country-club-09.svg",
+        "crescent-oaks-country-club-10.svg",
+        "crescent-oaks-country-club-11.svg",
+        "crescent-oaks-country-club-12.svg",
+        "crescent-oaks-country-club-13.svg",
+        "crescent-oaks-country-club-14.svg",
+        "crescent-oaks-country-club-15.svg",
+        "crescent-oaks-country-club-16.svg",
+        "crescent-oaks-country-club-17.svg",
+        "crescent-oaks-country-club-18.svg"
       ],
-      "bytes": 3921,
+      "bytes": 95384,
       "lat": 28.159418,
       "lng": -82.68852
     },
@@ -6723,7 +6777,7 @@
         "Iv/V": 5198,
         "V": 4787
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/cypress-at-royal-poinciana-golf-club",
       "files": [
         "course.json",
@@ -6746,7 +6800,7 @@
         "cypress-at-royal-poinciana-golf-club-17.svg",
         "cypress-at-royal-poinciana-golf-club-18.svg"
       ],
-      "bytes": 89712,
+      "bytes": 89744,
       "lat": 26.196523,
       "lng": -81.779581
     },
@@ -7109,7 +7163,7 @@
         "Red": 5339,
         "Silver": 4596
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/cypress-run-golf-club",
       "files": [
         "course.json",
@@ -7132,7 +7186,7 @@
         "cypress-run-golf-club-17.svg",
         "cypress-run-golf-club-18.svg"
       ],
-      "bytes": 101071,
+      "bytes": 101371,
       "lat": 28.158689,
       "lng": -82.707785
     },
@@ -8756,30 +8810,12 @@
       "par": 72,
       "tees": [],
       "yards": {},
-      "version": 6,
+      "version": 7,
       "folder": "courses/east-at-imperial-golf-club",
       "files": [
-        "course.json",
-        "east-at-imperial-golf-club-01.svg",
-        "east-at-imperial-golf-club-02.svg",
-        "east-at-imperial-golf-club-03.svg",
-        "east-at-imperial-golf-club-04.svg",
-        "east-at-imperial-golf-club-05.svg",
-        "east-at-imperial-golf-club-06.svg",
-        "east-at-imperial-golf-club-07.svg",
-        "east-at-imperial-golf-club-08.svg",
-        "east-at-imperial-golf-club-09.svg",
-        "east-at-imperial-golf-club-10.svg",
-        "east-at-imperial-golf-club-11.svg",
-        "east-at-imperial-golf-club-12.svg",
-        "east-at-imperial-golf-club-13.svg",
-        "east-at-imperial-golf-club-14.svg",
-        "east-at-imperial-golf-club-15.svg",
-        "east-at-imperial-golf-club-16.svg",
-        "east-at-imperial-golf-club-17.svg",
-        "east-at-imperial-golf-club-18.svg"
+        "course.json"
       ],
-      "bytes": 74793,
+      "bytes": 1801,
       "lat": 26.294496,
       "lng": -81.777242
     },
@@ -9380,7 +9416,7 @@
         "Men'S": 3004,
         "Ladies'": 2401
       },
-      "version": 4,
+      "version": 5,
       "folder": "courses/el-rio-golf-club",
       "files": [
         "course.json",
@@ -9403,7 +9439,7 @@
         "el-rio-golf-club-17.svg",
         "el-rio-golf-club-18.svg"
       ],
-      "bytes": 37483,
+      "bytes": 37280,
       "lat": 26.652241,
       "lng": -81.909955
     },
@@ -9666,7 +9702,7 @@
         "Copper/Jade": 5128,
         "Jade": 4739
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/esplanade-golf-and-country-club-of-naples",
       "files": [
         "course.json",
@@ -9689,7 +9725,7 @@
         "esplanade-golf-and-country-club-of-naples-17.svg",
         "esplanade-golf-and-country-club-of-naples-18.svg"
       ],
-      "bytes": 104240,
+      "bytes": 100988,
       "lat": 26.289246,
       "lng": -81.699737
     },
@@ -11331,7 +11367,7 @@
         "V/Vi": 4789,
         "VI": 4435
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/gold-green-at-wyndemere-country-club",
       "files": [
         "course.json",
@@ -11354,7 +11390,7 @@
         "gold-green-at-wyndemere-country-club-17.svg",
         "gold-green-at-wyndemere-country-club-18.svg"
       ],
-      "bytes": 83306,
+      "bytes": 86984,
       "lat": 26.187655,
       "lng": -81.744765
     },
@@ -11957,7 +11993,7 @@
         "V/Vi": 4810,
         "VI": 4518
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/green-white-at-wyndemere-country-club",
       "files": [
         "course.json",
@@ -11980,7 +12016,7 @@
         "green-white-at-wyndemere-country-club-17.svg",
         "green-white-at-wyndemere-country-club-18.svg"
       ],
-      "bytes": 79159,
+      "bytes": 78411,
       "lat": 26.187655,
       "lng": -81.744765
     },
@@ -15455,7 +15491,7 @@
         "Silver": 5419,
         "Red": 5104
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/kissimmee-bay-country-club",
       "files": [
         "course.json",
@@ -15478,7 +15514,7 @@
         "kissimmee-bay-country-club-17.svg",
         "kissimmee-bay-country-club-18.svg"
       ],
-      "bytes": 72299,
+      "bytes": 72519,
       "lat": 28.307766,
       "lng": -81.327789
     },
@@ -17176,21 +17212,12 @@
         "Back": 1630,
         "Web": 1628
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/live-oak-pitch-putt-golf-course",
       "files": [
-        "course.json",
-        "live-oak-pitch-putt-golf-course-01.svg",
-        "live-oak-pitch-putt-golf-course-02.svg",
-        "live-oak-pitch-putt-golf-course-03.svg",
-        "live-oak-pitch-putt-golf-course-04.svg",
-        "live-oak-pitch-putt-golf-course-05.svg",
-        "live-oak-pitch-putt-golf-course-06.svg",
-        "live-oak-pitch-putt-golf-course-07.svg",
-        "live-oak-pitch-putt-golf-course-08.svg",
-        "live-oak-pitch-putt-golf-course-09.svg"
+        "course.json"
       ],
-      "bytes": 17209,
+      "bytes": 2660,
       "lat": 28.785132,
       "lng": -81.986108
     },
@@ -17290,16 +17317,21 @@
         "Gold": 1475,
         "Red": 983
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/longleaf-executive-golf-course",
       "files": [
         "course.json",
         "longleaf-executive-golf-course-01.svg",
+        "longleaf-executive-golf-course-02.svg",
+        "longleaf-executive-golf-course-03.svg",
+        "longleaf-executive-golf-course-04.svg",
+        "longleaf-executive-golf-course-05.svg",
+        "longleaf-executive-golf-course-06.svg",
         "longleaf-executive-golf-course-07.svg",
         "longleaf-executive-golf-course-08.svg",
         "longleaf-executive-golf-course-09.svg"
       ],
-      "bytes": 9070,
+      "bytes": 24109,
       "lat": 28.792844,
       "lng": -82.009834
     },
@@ -17472,7 +17504,7 @@
         "Red": 4807,
         "Orange": 4137
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/lost-key-golf-club",
       "files": [
         "course.json",
@@ -17495,7 +17527,7 @@
         "lost-key-golf-club-17.svg",
         "lost-key-golf-club-18.svg"
       ],
-      "bytes": 100785,
+      "bytes": 106789,
       "lat": 30.297011,
       "lng": -87.4411
     },
@@ -17528,12 +17560,20 @@
       "par": 29,
       "tees": [],
       "yards": {},
-      "version": 1,
+      "version": 2,
       "folder": "courses/lowlands-executive-golf-course",
       "files": [
-        "course.json"
+        "course.json",
+        "lowlands-executive-golf-course-02.svg",
+        "lowlands-executive-golf-course-03.svg",
+        "lowlands-executive-golf-course-04.svg",
+        "lowlands-executive-golf-course-05.svg",
+        "lowlands-executive-golf-course-06.svg",
+        "lowlands-executive-golf-course-07.svg",
+        "lowlands-executive-golf-course-08.svg",
+        "lowlands-executive-golf-course-09.svg"
       ],
-      "bytes": 1010,
+      "bytes": 21436,
       "lat": 28.807096,
       "lng": -82.025006
     },
@@ -18187,7 +18227,7 @@
         "Tee Iii": 5667,
         "Tee Ii-I": 4981
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/marsh-at-bonita-bay-club",
       "files": [
         "course.json",
@@ -18210,7 +18250,7 @@
         "marsh-at-bonita-bay-club-17.svg",
         "marsh-at-bonita-bay-club-18.svg"
       ],
-      "bytes": 93663,
+      "bytes": 94024,
       "lat": 26.3522,
       "lng": -81.813653
     },
@@ -18487,7 +18527,7 @@
         "Championship": 7133,
         "Back": 6709
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/medalist-golf-club",
       "files": [
         "course.json",
@@ -18510,7 +18550,7 @@
         "medalist-golf-club-17.svg",
         "medalist-golf-club-18.svg"
       ],
-      "bytes": 110142,
+      "bytes": 109400,
       "lat": 27.082652,
       "lng": -80.149389
     },
@@ -18532,12 +18572,30 @@
         "White": 6104,
         "Red": 5325
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/metrowest-golf-club",
       "files": [
-        "course.json"
+        "course.json",
+        "metrowest-golf-club-01.svg",
+        "metrowest-golf-club-02.svg",
+        "metrowest-golf-club-03.svg",
+        "metrowest-golf-club-04.svg",
+        "metrowest-golf-club-05.svg",
+        "metrowest-golf-club-06.svg",
+        "metrowest-golf-club-07.svg",
+        "metrowest-golf-club-08.svg",
+        "metrowest-golf-club-09.svg",
+        "metrowest-golf-club-10.svg",
+        "metrowest-golf-club-11.svg",
+        "metrowest-golf-club-12.svg",
+        "metrowest-golf-club-13.svg",
+        "metrowest-golf-club-14.svg",
+        "metrowest-golf-club-15.svg",
+        "metrowest-golf-club-16.svg",
+        "metrowest-golf-club-17.svg",
+        "metrowest-golf-club-18.svg"
       ],
-      "bytes": 3458,
+      "bytes": 49034,
       "lat": 28.520885,
       "lng": -81.477766
     },
@@ -19141,7 +19199,7 @@
         "White": 3596,
         "Red": 3165
       },
-      "version": 4,
+      "version": 5,
       "folder": "courses/moorings-country-club",
       "files": [
         "course.json",
@@ -19164,7 +19222,7 @@
         "moorings-country-club-17.svg",
         "moorings-country-club-18.svg"
       ],
-      "bytes": 76316,
+      "bytes": 76130,
       "lat": 26.176914,
       "lng": -81.805792
     },
@@ -22437,7 +22495,7 @@
         "White": 6118,
         "Red": 5084
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/pensacola-country-club",
       "files": [
         "course.json",
@@ -22460,7 +22518,7 @@
         "pensacola-country-club-17.svg",
         "pensacola-country-club-18.svg"
       ],
-      "bytes": 93164,
+      "bytes": 108357,
       "lat": 30.386008,
       "lng": -87.261998
     },
@@ -23093,7 +23151,7 @@
         "Iv/V": 5201,
         "V": 4938
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/pines-at-royal-poinciana-golf-club",
       "files": [
         "course.json",
@@ -23116,7 +23174,7 @@
         "pines-at-royal-poinciana-golf-club-17.svg",
         "pines-at-royal-poinciana-golf-club-18.svg"
       ],
-      "bytes": 87580,
+      "bytes": 91509,
       "lat": 26.196523,
       "lng": -81.779581
     },
@@ -23702,30 +23760,12 @@
         "White": 5190,
         "Red": 4445
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/quail-ridge-golf-country-club",
       "files": [
-        "course.json",
-        "quail-ridge-golf-country-club-01.svg",
-        "quail-ridge-golf-country-club-02.svg",
-        "quail-ridge-golf-country-club-03.svg",
-        "quail-ridge-golf-country-club-04.svg",
-        "quail-ridge-golf-country-club-05.svg",
-        "quail-ridge-golf-country-club-06.svg",
-        "quail-ridge-golf-country-club-07.svg",
-        "quail-ridge-golf-country-club-08.svg",
-        "quail-ridge-golf-country-club-09.svg",
-        "quail-ridge-golf-country-club-10.svg",
-        "quail-ridge-golf-country-club-11.svg",
-        "quail-ridge-golf-country-club-12.svg",
-        "quail-ridge-golf-country-club-13.svg",
-        "quail-ridge-golf-country-club-14.svg",
-        "quail-ridge-golf-country-club-15.svg",
-        "quail-ridge-golf-country-club-16.svg",
-        "quail-ridge-golf-country-club-17.svg",
-        "quail-ridge-golf-country-club-18.svg"
+        "course.json"
       ],
-      "bytes": 48223,
+      "bytes": 3093,
       "lat": 26.506691,
       "lng": -80.101366
     },
@@ -23870,7 +23910,7 @@
         "White": 5351,
         "Silver": 4822
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/quarry-at-black-diamond-ranch-golf-country-club",
       "files": [
         "course.json",
@@ -23893,7 +23933,7 @@
         "quarry-at-black-diamond-ranch-golf-country-club-17.svg",
         "quarry-at-black-diamond-ranch-golf-country-club-18.svg"
       ],
-      "bytes": 113593,
+      "bytes": 112664,
       "lat": 28.907393,
       "lng": -82.489858
     },
@@ -23946,12 +23986,30 @@
         "White": 5354,
         "Silver": 4983
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/ranch-at-black-diamond-ranch-golf-country-club",
       "files": [
-        "course.json"
+        "course.json",
+        "ranch-at-black-diamond-ranch-golf-country-club-01.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-02.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-03.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-04.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-05.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-06.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-07.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-08.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-09.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-10.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-11.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-12.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-13.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-14.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-15.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-16.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-17.svg",
+        "ranch-at-black-diamond-ranch-golf-country-club-18.svg"
       ],
-      "bytes": 4092,
+      "bytes": 106573,
       "lat": 28.907393,
       "lng": -82.489858
     },
@@ -24436,12 +24494,20 @@
       "par": 54,
       "tees": [],
       "yards": {},
-      "version": 1,
+      "version": 2,
       "folder": "courses/richmond-pitch-and-putt-at-the-villages-executive-golf-trail",
       "files": [
-        "course.json"
+        "course.json",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-01.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-03.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-04.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-05.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-06.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-07.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-08.svg",
+        "richmond-pitch-and-putt-at-the-villages-executive-golf-trail-09.svg"
       ],
-      "bytes": 1875,
+      "bytes": 21688,
       "lat": 28.823954,
       "lng": -82.018147
     },
@@ -26320,7 +26386,7 @@
         "Green/Red": 5421,
         "Red": 5136
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/sawgrass-country-club-east-south",
       "files": [
         "course.json",
@@ -26337,7 +26403,7 @@
         "sawgrass-country-club-east-south-17.svg",
         "sawgrass-country-club-east-south-18.svg"
       ],
-      "bytes": 85862,
+      "bytes": 85506,
       "lat": 30.188018,
       "lng": -81.370232
     },
@@ -27007,12 +27073,30 @@
         "Green": 4576,
         "Friendly": 3842
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/shallow-creek-golf-club",
       "files": [
-        "course.json"
+        "course.json",
+        "shallow-creek-golf-club-01.svg",
+        "shallow-creek-golf-club-02.svg",
+        "shallow-creek-golf-club-03.svg",
+        "shallow-creek-golf-club-04.svg",
+        "shallow-creek-golf-club-05.svg",
+        "shallow-creek-golf-club-06.svg",
+        "shallow-creek-golf-club-07.svg",
+        "shallow-creek-golf-club-08.svg",
+        "shallow-creek-golf-club-09.svg",
+        "shallow-creek-golf-club-10.svg",
+        "shallow-creek-golf-club-11.svg",
+        "shallow-creek-golf-club-12.svg",
+        "shallow-creek-golf-club-13.svg",
+        "shallow-creek-golf-club-14.svg",
+        "shallow-creek-golf-club-15.svg",
+        "shallow-creek-golf-club-16.svg",
+        "shallow-creek-golf-club-17.svg",
+        "shallow-creek-golf-club-18.svg"
       ],
-      "bytes": 4338,
+      "bytes": 64204,
       "lat": 28.738869,
       "lng": -81.999546
     },
@@ -27781,7 +27865,7 @@
         "Iv/V": 4721,
         "V": 4435
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/south-at-quail-ridge-country-club",
       "files": [
         "course.json",
@@ -27804,7 +27888,7 @@
         "south-at-quail-ridge-country-club-17.svg",
         "south-at-quail-ridge-country-club-18.svg"
       ],
-      "bytes": 59262,
+      "bytes": 64206,
       "lat": 26.506691,
       "lng": -80.101366
     },
@@ -28011,12 +28095,30 @@
         "Green": 4746,
         "Friendly": 4019
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/southern-oaks-golf-club",
       "files": [
-        "course.json"
+        "course.json",
+        "southern-oaks-golf-club-01.svg",
+        "southern-oaks-golf-club-02.svg",
+        "southern-oaks-golf-club-03.svg",
+        "southern-oaks-golf-club-04.svg",
+        "southern-oaks-golf-club-05.svg",
+        "southern-oaks-golf-club-06.svg",
+        "southern-oaks-golf-club-07.svg",
+        "southern-oaks-golf-club-08.svg",
+        "southern-oaks-golf-club-09.svg",
+        "southern-oaks-golf-club-10.svg",
+        "southern-oaks-golf-club-11.svg",
+        "southern-oaks-golf-club-12.svg",
+        "southern-oaks-golf-club-13.svg",
+        "southern-oaks-golf-club-14.svg",
+        "southern-oaks-golf-club-15.svg",
+        "southern-oaks-golf-club-16.svg",
+        "southern-oaks-golf-club-17.svg",
+        "southern-oaks-golf-club-18.svg"
       ],
-      "bytes": 3964,
+      "bytes": 70093,
       "lat": 28.787873,
       "lng": -81.967128
     },
@@ -30956,7 +31058,7 @@
         "Iv/V": 5505,
         "V": 5205
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/the-club-at-mediterra-north-course",
       "files": [
         "course.json",
@@ -30979,7 +31081,7 @@
         "the-club-at-mediterra-north-course-17.svg",
         "the-club-at-mediterra-north-course-18.svg"
       ],
-      "bytes": 110435,
+      "bytes": 107119,
       "lat": 26.310088,
       "lng": -81.770639
     },
@@ -31011,7 +31113,7 @@
         "Iv/V": 5397,
         "V": 5074
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/the-club-at-mediterra-south-course",
       "files": [
         "course.json",
@@ -31034,7 +31136,7 @@
         "the-club-at-mediterra-south-course-17.svg",
         "the-club-at-mediterra-south-course-18.svg"
       ],
-      "bytes": 110104,
+      "bytes": 111500,
       "lat": 26.310088,
       "lng": -81.770639
     },
@@ -31185,7 +31287,7 @@
         "Red": 4521,
         "Scoring": 3854
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/the-club-at-the-strand-preserve-savannah-course",
       "files": [
         "course.json",
@@ -31208,7 +31310,7 @@
         "the-club-at-the-strand-preserve-savannah-course-17.svg",
         "the-club-at-the-strand-preserve-savannah-course-18.svg"
       ],
-      "bytes": 100083,
+      "bytes": 97372,
       "lat": 26.292532,
       "lng": -81.747026
     },
@@ -31244,7 +31346,7 @@
         "Red": 4503,
         "Scoring": 3759
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/the-club-at-the-strand-sabal-preserve-course",
       "files": [
         "course.json",
@@ -31267,7 +31369,7 @@
         "the-club-at-the-strand-sabal-preserve-course-17.svg",
         "the-club-at-the-strand-sabal-preserve-course-18.svg"
       ],
-      "bytes": 102316,
+      "bytes": 100024,
       "lat": 26.292532,
       "lng": -81.747026
     },
@@ -31301,7 +31403,7 @@
         "Red": 4622,
         "Scoring": 3955
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/the-club-at-the-strand-savannah-sabal-course",
       "files": [
         "course.json",
@@ -31324,7 +31426,7 @@
         "the-club-at-the-strand-savannah-sabal-course-17.svg",
         "the-club-at-the-strand-savannah-sabal-course-18.svg"
       ],
-      "bytes": 104841,
+      "bytes": 105570,
       "lat": 26.292532,
       "lng": -81.747026
     },
@@ -31458,7 +31560,7 @@
         "Red/Green": 4490,
         "Green": 4337
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/the-club-pelican-bay-club-bay-course",
       "files": [
         "course.json",
@@ -31481,7 +31583,7 @@
         "the-club-pelican-bay-club-bay-course-17.svg",
         "the-club-pelican-bay-club-bay-course-18.svg"
       ],
-      "bytes": 111340,
+      "bytes": 110498,
       "lat": 26.231334,
       "lng": -81.806743
     },
@@ -31513,7 +31615,7 @@
         "Red/Green": 4624,
         "Green": 4417
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/the-club-pelican-bay-club-pelican-course",
       "files": [
         "course.json",
@@ -31536,7 +31638,7 @@
         "the-club-pelican-bay-club-pelican-course-17.svg",
         "the-club-pelican-bay-club-pelican-course-18.svg"
       ],
-      "bytes": 118622,
+      "bytes": 117780,
       "lat": 26.231334,
       "lng": -81.806743
     },
@@ -32457,7 +32559,7 @@
         "Gold": 5091,
         "Quartz": 4749
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/the-golf-lodge-at-the-quarry",
       "files": [
         "course.json",
@@ -32480,7 +32582,7 @@
         "the-golf-lodge-at-the-quarry-17.svg",
         "the-golf-lodge-at-the-quarry-18.svg"
       ],
-      "bytes": 107326,
+      "bytes": 107339,
       "lat": 26.27864,
       "lng": -81.677213
     },
@@ -33007,7 +33109,7 @@
         "III": 5839,
         "IV": 5219
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/the-north-at-vineyards-of-naples",
       "files": [
         "course.json",
@@ -33030,7 +33132,7 @@
         "the-north-at-vineyards-of-naples-17.svg",
         "the-north-at-vineyards-of-naples-18.svg"
       ],
-      "bytes": 97885,
+      "bytes": 97837,
       "lat": 26.213353,
       "lng": -81.727267
     },
@@ -33540,7 +33642,7 @@
         "Red": 4984,
         "Purple": 4821
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/the-rookery-at-marco",
       "files": [
         "course.json",
@@ -33563,7 +33665,7 @@
         "the-rookery-at-marco-17.svg",
         "the-rookery-at-marco-18.svg"
       ],
-      "bytes": 106540,
+      "bytes": 112369,
       "lat": 26.023536,
       "lng": -81.677266
     },
@@ -33610,12 +33712,21 @@
       "par": 28,
       "tees": [],
       "yards": {},
-      "version": 1,
+      "version": 2,
       "folder": "courses/the-village-of-fenney-gray-fox-course",
       "files": [
-        "course.json"
+        "course.json",
+        "the-village-of-fenney-gray-fox-course-01.svg",
+        "the-village-of-fenney-gray-fox-course-02.svg",
+        "the-village-of-fenney-gray-fox-course-03.svg",
+        "the-village-of-fenney-gray-fox-course-04.svg",
+        "the-village-of-fenney-gray-fox-course-05.svg",
+        "the-village-of-fenney-gray-fox-course-06.svg",
+        "the-village-of-fenney-gray-fox-course-07.svg",
+        "the-village-of-fenney-gray-fox-course-08.svg",
+        "the-village-of-fenney-gray-fox-course-09.svg"
       ],
-      "bytes": 1023,
+      "bytes": 22460,
       "lat": 28.795066,
       "lng": -82.04396
     },
@@ -33830,7 +33941,7 @@
         "Lavender": 4878,
         "Family": 3975
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/tiburon-golf-club-the-black-course",
       "files": [
         "course.json",
@@ -33853,7 +33964,7 @@
         "tiburon-golf-club-the-black-course-17.svg",
         "tiburon-golf-club-the-black-course-18.svg"
       ],
-      "bytes": 133960,
+      "bytes": 128796,
       "lat": 26.247831,
       "lng": -81.764888
     },
@@ -33883,7 +33994,7 @@
         "Blue/Lavender": 5391,
         "Lavender": 5112
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/tiburon-golf-club-the-gold-course",
       "files": [
         "course.json",
@@ -33906,7 +34017,7 @@
         "tiburon-golf-club-the-gold-course-17.svg",
         "tiburon-golf-club-the-gold-course-18.svg"
       ],
-      "bytes": 102437,
+      "bytes": 102465,
       "lat": 26.247831,
       "lng": -81.764888
     },
@@ -35468,7 +35579,7 @@
         "V": 4524,
         "VI": 4067
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/twineagles-golf-country-club-eagle-course",
       "files": [
         "course.json",
@@ -35491,7 +35602,7 @@
         "twineagles-golf-country-club-eagle-course-17.svg",
         "twineagles-golf-country-club-eagle-course-18.svg"
       ],
-      "bytes": 121383,
+      "bytes": 122479,
       "lat": 26.288307,
       "lng": -81.631003
     },
@@ -35525,7 +35636,7 @@
         "Tee Iv/V": 4870,
         "Tee V": 4503
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/twineagles-golf-country-club-talon-course",
       "files": [
         "course.json",
@@ -35548,7 +35659,7 @@
         "twineagles-golf-country-club-talon-course-17.svg",
         "twineagles-golf-country-club-talon-course-18.svg"
       ],
-      "bytes": 118902,
+      "bytes": 119004,
       "lat": 26.288307,
       "lng": -81.631003
     },
@@ -36517,7 +36628,7 @@
         "Club": 5465,
         "Forward": 4516
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/westchase-golf-club",
       "files": [
         "course.json",
@@ -36536,9 +36647,10 @@
         "westchase-golf-club-14.svg",
         "westchase-golf-club-15.svg",
         "westchase-golf-club-16.svg",
-        "westchase-golf-club-17.svg"
+        "westchase-golf-club-17.svg",
+        "westchase-golf-club-18.svg"
       ],
-      "bytes": 50890,
+      "bytes": 95882,
       "lat": 28.047853,
       "lng": -82.616053
     },
@@ -36758,7 +36870,7 @@
         "V/Vi": 4732,
         "VI": 4441
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/white-gold-at-wyndemere-country-club",
       "files": [
         "course.json",
@@ -36781,7 +36893,7 @@
         "white-gold-at-wyndemere-country-club-17.svg",
         "white-gold-at-wyndemere-country-club-18.svg"
       ],
-      "bytes": 87079,
+      "bytes": 89959,
       "lat": 26.187655,
       "lng": -81.744765
     },
@@ -36998,7 +37110,7 @@
         "Orange": 5440,
         "Green": 5002
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/wilderness-country-club",
       "files": [
         "course.json",
@@ -37021,7 +37133,7 @@
         "wilderness-country-club-17.svg",
         "wilderness-country-club-18.svg"
       ],
-      "bytes": 77712,
+      "bytes": 77713,
       "lat": 26.179899,
       "lng": -81.787913
     },
@@ -37247,7 +37359,7 @@
         "Green": 5054,
         "Friendly": 3999
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/woodlands-championship-golf-course",
       "files": [
         "course.json",
@@ -37257,9 +37369,20 @@
         "woodlands-championship-golf-course-04.svg",
         "woodlands-championship-golf-course-05.svg",
         "woodlands-championship-golf-course-06.svg",
-        "woodlands-championship-golf-course-07.svg"
+        "woodlands-championship-golf-course-07.svg",
+        "woodlands-championship-golf-course-08.svg",
+        "woodlands-championship-golf-course-09.svg",
+        "woodlands-championship-golf-course-10.svg",
+        "woodlands-championship-golf-course-11.svg",
+        "woodlands-championship-golf-course-12.svg",
+        "woodlands-championship-golf-course-13.svg",
+        "woodlands-championship-golf-course-14.svg",
+        "woodlands-championship-golf-course-15.svg",
+        "woodlands-championship-golf-course-16.svg",
+        "woodlands-championship-golf-course-17.svg",
+        "woodlands-championship-golf-course-18.svg"
       ],
-      "bytes": 34706,
+      "bytes": 70257,
       "lat": 28.770636,
       "lng": -81.988786
     },
