@@ -12,31 +12,36 @@
       "number": 1,
       "par": 5,
       "handicap": 2,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-01"
     },
     {
       "number": 2,
       "par": 5,
       "handicap": 7,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-02"
     },
     {
       "number": 3,
       "par": 4,
       "handicap": 8,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-03"
     },
     {
       "number": 4,
       "par": 4,
       "handicap": 3,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-04"
     },
     {
       "number": 5,
       "par": 4,
       "handicap": 6,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-05"
     },
     {
       "number": 6,
@@ -48,13 +53,15 @@
       "number": 7,
       "par": 4,
       "handicap": 5,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-07"
     },
     {
       "number": 8,
       "par": 3,
       "handicap": 1,
-      "yards": {}
+      "yards": {},
+      "map": "belle-glade-country-club-calusa-course-08"
     },
     {
       "number": 9,
@@ -63,5 +70,5 @@
       "yards": {}
     }
   ],
-  "version": 1
+  "version": 2
 }

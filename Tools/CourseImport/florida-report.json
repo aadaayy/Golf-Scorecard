@@ -1,7 +1,7 @@
 {
  "added": 1014,
- "by_card": 108,
- "chained": 143,
+ "by_card": 107,
+ "chained": 146,
  "fetched": 1434,
  "no_drawing": {
   "greens mapped, no holes": [
@@ -42,7 +42,6 @@
    "legends-walk-at-orange-lake-resort",
    "creek-at-quail-creek-country-club",
    "st-john-golf-country-club",
-   "sarasota-at-the-villages-executive-golf-trail",
    "bobby-jones-golf-club-john-hamilton-gillespie-course",
    "the-golf-garden-of-destin",
    "highlands-at-black-diamond-ranch-golf-country-club",
@@ -54,7 +53,6 @@
    "west-at-imperial-golf-club",
    "mcarthur-golf-club-backyard-course",
    "cabot-citrus-farms-the-wedge-course",
-   "volusia-at-the-villages-executive-golf-trail",
    "cabot-citrus-farms-the-squeeze-course",
    "st-mellion-golf-club-nicklaus-course",
    "quail-at-quail-creek-country-club",
@@ -120,8 +118,7 @@
    "winter-park-pines-golf-club",
    "championsgate-golf-club-national",
    "terrace-hill-golf-club",
-   "the-cypress-at-palm-beach-polo-country-club",
-   "st-johns-golf-club"
+   "the-cypress-at-palm-beach-polo-country-club"
   ],
   "holes nearby, outside the outline": [
    "vasari-country-club",
@@ -131,12 +128,10 @@
    "bentley-village-golf-club",
    "red-blue-at-westchester-golf-country-club",
    "the-club-at-polo-club",
-   "north-at-bay-palms-golf-complex",
    "naples-national-golf-club",
    "lakes-at-sandridge-golf-club",
    "the-preserve-golf-club",
    "clerbrook-golf-rv-resort",
-   "belle-glade-country-club-seminole-course",
    "ritz-carlton-members-golf-club",
    "talis-park-golf-club",
    "magnolia-landing-golf-country-club",
@@ -150,7 +145,6 @@
    "bonita-bay-east-cypress-course",
    "betmar-acres-golf-club-blue-course",
    "margate-executive-golf-course",
-   "belle-glade-country-club-calusa-course",
    "bonita-fairways",
    "citrus-hills-golf-country-club-meadows-course",
    "the-lakes-golf-club",
@@ -160,8 +154,8 @@
    "hammock-at-ocean-reef-club",
    "betmar-acres-golf-club-gold-course",
    "bonita-bay-east-sabal-course",
-   "belle-glade-country-club-tequesta-course",
    "championship-at-boca-raton-municipal-golf-course",
+   "legacy-club-at-alaqua-lakes",
    "windswept-dunes-golf-course",
    "citrus-hills-golf-country-club-oaks-course",
    "boca-lago-country-club-south-course",
@@ -197,7 +191,6 @@
    "florida-caverns-golf-course",
    "spanish-lakes-golf-village",
    "glynlea-country-club",
-   "soleta-golf-golf-club-the-colt",
    "cypress-lakes-homeowners-golf-course",
    "meadowbrook-golf-club",
    "treasure-bay-golf-tennis",
@@ -208,7 +201,6 @@
    "forest-oaks-golf-club",
    "the-resort-at-longboat-key-club-harbourside-white-egret-blue-heron",
    "tortoise-hare-at-on-top-of-the-world",
-   "soleta-golf-golf-club",
    "the-resort-at-longboat-key-club-harbourside-blue-heron-red-hawk",
    "the-golden-bear-club-at-keene-s-point",
    "eighteen-hole-at-on-top-of-the-world-golf-club",
@@ -322,7 +314,6 @@
    "carefree-country-club",
    "whispering-oak-at-verandah",
    "torrey-oaks-rv-and-golf-resort",
-   "legacy-club-at-alaqua-lakes",
    "american-golf-club-vero-beach-blue-course",
    "north-at-lake-henry-golf-club",
    "heather-golf-country-club",
@@ -446,6 +437,7 @@
    "north-at-hunters-run-golf-course",
    "st-andrews-country-club-arnold-palmer-course",
    "river-lakes-course-at-pelican-sound-golf-river-club",
+   "st-johns-golf-club",
    "st-joseph-bay-golf-club",
    "marsh-view-pitch-putt",
    "gator-creek-golf-course"
@@ -453,14 +445,14 @@
  },
  "no_drawing_counts": {
   "greens mapped, no holes": 28,
-  "holes mapped, didn't match": 30,
+  "holes mapped, didn't match": 28,
   "holes mapped, numbering unclear": 8,
   "holes mapped, pars differ": 29,
-  "holes nearby but no course outline": 14,
-  "holes nearby, outside the outline": 63,
-  "nothing mapped": 33,
-  "outline only": 178,
-  "some holes mapped": 45
+  "holes nearby but no course outline": 13,
+  "holes nearby, outside the outline": 60,
+  "nothing mapped": 31,
+  "outline only": 177,
+  "some holes mapped": 46
  },
  "skipped": {
   "a hole has no par": [
@@ -924,8 +916,8 @@
   "placeholder scorecard (every hole par 4, nothing else)": 1,
   "town was only a zip code (shown as Florida)": 2
  },
- "with_drawings": 586,
- "with_every_drawing": 518,
+ "with_drawings": 594,
+ "with_every_drawing": 523,
  "with_location": 1014,
  "with_yardages": 901
 }
