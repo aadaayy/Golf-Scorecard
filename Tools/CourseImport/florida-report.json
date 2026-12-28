@@ -1,7 +1,7 @@
 {
  "added": 1014,
- "by_card": 107,
- "chained": 146,
+ "by_card": 104,
+ "chained": 155,
  "fetched": 1434,
  "no_drawing": {
   "greens mapped, no holes": [
@@ -15,7 +15,6 @@
    "magnolia-point-golf-country-club",
    "ryder-course-at-pga-golf-club",
    "caloosa-golf-country-club",
-   "palma-ceia-golf-country-club",
    "the-ritz-carlton-golf-club-orlando-grande-lakes",
    "largo-golf-course",
    "emerald-dunes-golf-club",
@@ -44,7 +43,6 @@
    "st-john-golf-country-club",
    "bobby-jones-golf-club-john-hamilton-gillespie-course",
    "the-golf-garden-of-destin",
-   "highlands-at-black-diamond-ranch-golf-country-club",
    "the-greens-at-churchill-s",
    "legacy-golf-club-executive-course",
    "bay-hill-club-lodge-charger-course",
@@ -84,7 +82,6 @@
    "eglin-afb-golf-course-falcon",
    "the-club-renaissance",
    "baytree-golf-course",
-   "the-golf-club-at-fiddlers-creek",
    "eglin-afb-golf-course-eagle",
    "riverbend-golf-club",
    "bayhead-lake-golf-course-at-countryside-country-club",
@@ -121,6 +118,7 @@
    "the-cypress-at-palm-beach-polo-country-club"
   ],
   "holes nearby, outside the outline": [
+   "sanctuary-at-river-strand-golf-and-country-club",
    "vasari-country-club",
    "leisureville-fairway",
    "high-point-country-club",
@@ -150,7 +148,6 @@
    "the-lakes-golf-club",
    "fiddlesticks-country-club-long-mean-course",
    "executive-at-boca-raton-municipal-golf-course",
-   "rotonda-golf-country-club-long-marsh-the-pine-valley-course",
    "hammock-at-ocean-reef-club",
    "betmar-acres-golf-club-gold-course",
    "bonita-bay-east-sabal-course",
@@ -160,10 +157,10 @@
    "citrus-hills-golf-country-club-oaks-course",
    "boca-lago-country-club-south-course",
    "glen-abbey-golf-club",
-   "valley-pines-golf-club",
    "gleneagles-country-club-victory-course",
    "boca-lago-country-club-east-course",
    "harbor-hills-country-club",
+   "estuary-at-river-strand-golf-and-country-club",
    "copperleaf-golf-club",
    "gold-red-at-westchester-golf-country-club",
    "santa-lucia-river-club-the-ballantrae-golf-course",
@@ -175,7 +172,6 @@
    "the-links-golf-club",
    "pelican-pointe-golf-country-club-preserve-hatchett-course",
    "fiddlesticks-country-club-wee-friendly-course",
-   "lake-jovita-golf-country-club-south-course",
    "gleneagles-country-club-legends-course",
    "links-of-spruce-creek-south",
    "blue-gold-at-westchester-golf-country-club",
@@ -216,7 +212,6 @@
    "north-east-at-ocean-breeze-golf-country-club"
   ],
   "outline only": [
-   "sanctuary-at-river-strand-golf-and-country-club",
    "south-at-fountains-country-club",
    "champions-at-palm-aire-country-club",
    "lutz-executive-golf-center",
@@ -258,7 +253,6 @@
    "lake-ashton-golf-club-the-west-course",
    "arcadia-village-country-club",
    "penney-farms-retirement-community-golf-course",
-   "waterlefe-golf-river-club",
    "seven-hills-golfers-club",
    "hideaway-beach-golf-course",
    "eagle-ridge-golf-club-memorial-course",
@@ -285,7 +279,6 @@
    "fairway-village-golf-course",
    "seven-lakes",
    "northdale-golf-club",
-   "lexington-oaks-golf-club",
    "eaglewood-country-club",
    "orchid-island-golf-beach-club",
    "azalea-boganvilia-golf-course-at-cleveland-heights-golf-club",
@@ -320,7 +313,6 @@
    "the-river-club",
    "hobe-sound-golf-club",
    "island-dunes-country-club",
-   "cheval-golf-and-athletic-club",
    "championship-at-seven-springs-country-club",
    "old-orange-at-verandah",
    "the-glades-resort",
@@ -328,7 +320,6 @@
    "eagle-ridge-golf-club-heritage-course",
    "lehigh-resort-club",
    "crane-watch-club",
-   "hunters-green-country-club",
    "boca-west-country-club-palmer-i",
    "cypress-greens-golf-tennis-community",
    "dutchmans-pipe-golf-club",
@@ -349,7 +340,6 @@
    "timber-pines-the-grand-pines-course",
    "suncoast-golf-center",
    "executive-at-harder-hall-country-club",
-   "estuary-at-river-strand-golf-and-country-club",
    "eagle-ridge-golf-club-masters-course",
    "high-ridge-country-club",
    "lake-fairways-country-club",
@@ -367,7 +357,6 @@
    "plantation-bay-golf-and-country-club-prestwick-golf-club",
    "the-eagles-golf-club-forest",
    "cypress-course-at-stonegate-golf-club",
-   "rosedale-golf-country-club",
    "monterey-yacht-country-club",
    "sebring-lakeside-golf-resort",
    "saddlebrook-resort-pine-oak",
@@ -444,14 +433,14 @@
   ]
  },
  "no_drawing_counts": {
-  "greens mapped, no holes": 28,
-  "holes mapped, didn't match": 28,
+  "greens mapped, no holes": 27,
+  "holes mapped, didn't match": 27,
   "holes mapped, numbering unclear": 8,
-  "holes mapped, pars differ": 29,
+  "holes mapped, pars differ": 28,
   "holes nearby but no course outline": 13,
-  "holes nearby, outside the outline": 60,
+  "holes nearby, outside the outline": 59,
   "nothing mapped": 31,
-  "outline only": 177,
+  "outline only": 170,
   "some holes mapped": 46
  },
  "skipped": {
@@ -916,8 +905,8 @@
   "placeholder scorecard (every hole par 4, nothing else)": 1,
   "town was only a zip code (shown as Florida)": 2
  },
- "with_drawings": 594,
- "with_every_drawing": 523,
+ "with_drawings": 605,
+ "with_every_drawing": 533,
  "with_location": 1014,
  "with_yardages": 901
 }

@@ -1044,7 +1044,7 @@
         "Blue": 4989,
         "Gold": 4493
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/babcock-national",
       "files": [
         "babcock-national-01.svg",
@@ -1067,7 +1067,7 @@
         "babcock-national-18.svg",
         "course.json"
       ],
-      "bytes": 48857,
+      "bytes": 47316,
       "lat": 26.796515,
       "lng": -81.733724
     },
@@ -2011,7 +2011,7 @@
         "Gold": 1608,
         "Green": 1277
       },
-      "version": 4,
+      "version": 5,
       "folder": "courses/beautyberry-at-the-villages-executive-golf-trail",
       "files": [
         "beautyberry-at-the-villages-executive-golf-trail-01.svg",
@@ -2025,7 +2025,7 @@
         "beautyberry-at-the-villages-executive-golf-trail-09.svg",
         "course.json"
       ],
-      "bytes": 25093,
+      "bytes": 25583,
       "lat": 28.747554,
       "lng": -81.972292
     },
@@ -2621,7 +2621,7 @@
         "#2": 5899,
         "#3": 5421
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/blue-red-at-foxfire-country-club",
       "files": [
         "blue-red-at-foxfire-country-club-01.svg",
@@ -2644,7 +2644,7 @@
         "blue-red-at-foxfire-country-club-18.svg",
         "course.json"
       ],
-      "bytes": 72585,
+      "bytes": 73292,
       "lat": 26.145474,
       "lng": -81.747373
     },
@@ -3803,7 +3803,7 @@
         "#3": 5910,
         "#4": 5115
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/burnt-pine-at-sandestin-golf-and-beach-resort",
       "files": [
         "burnt-pine-at-sandestin-golf-and-beach-resort-01.svg",
@@ -3826,7 +3826,7 @@
         "burnt-pine-at-sandestin-golf-and-beach-resort-18.svg",
         "course.json"
       ],
-      "bytes": 130690,
+      "bytes": 130677,
       "lat": 30.400698,
       "lng": -86.316243
     },
@@ -5131,12 +5131,30 @@
         "White": 5991,
         "Green": 5546
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/cheval-golf-and-athletic-club",
       "files": [
+        "cheval-golf-and-athletic-club-01.svg",
+        "cheval-golf-and-athletic-club-02.svg",
+        "cheval-golf-and-athletic-club-03.svg",
+        "cheval-golf-and-athletic-club-04.svg",
+        "cheval-golf-and-athletic-club-05.svg",
+        "cheval-golf-and-athletic-club-06.svg",
+        "cheval-golf-and-athletic-club-07.svg",
+        "cheval-golf-and-athletic-club-08.svg",
+        "cheval-golf-and-athletic-club-09.svg",
+        "cheval-golf-and-athletic-club-10.svg",
+        "cheval-golf-and-athletic-club-11.svg",
+        "cheval-golf-and-athletic-club-12.svg",
+        "cheval-golf-and-athletic-club-13.svg",
+        "cheval-golf-and-athletic-club-14.svg",
+        "cheval-golf-and-athletic-club-15.svg",
+        "cheval-golf-and-athletic-club-16.svg",
+        "cheval-golf-and-athletic-club-17.svg",
+        "cheval-golf-and-athletic-club-18.svg",
         "course.json"
       ],
-      "bytes": 3123,
+      "bytes": 54953,
       "lat": 28.150013,
       "lng": -82.507209
     },
@@ -6798,7 +6816,7 @@
         "Iv/V": 5198,
         "V": 4787
       },
-      "version": 10,
+      "version": 11,
       "folder": "courses/cypress-at-royal-poinciana-golf-club",
       "files": [
         "course.json",
@@ -6821,7 +6839,7 @@
         "cypress-at-royal-poinciana-golf-club-17.svg",
         "cypress-at-royal-poinciana-golf-club-18.svg"
       ],
-      "bytes": 90509,
+      "bytes": 91122,
       "lat": 26.196523,
       "lng": -81.779581
     },
@@ -9723,7 +9741,7 @@
         "Copper/Jade": 5128,
         "Jade": 4739
       },
-      "version": 10,
+      "version": 11,
       "folder": "courses/esplanade-golf-and-country-club-of-naples",
       "files": [
         "course.json",
@@ -9746,7 +9764,7 @@
         "esplanade-golf-and-country-club-of-naples-17.svg",
         "esplanade-golf-and-country-club-of-naples-18.svg"
       ],
-      "bytes": 100988,
+      "bytes": 101002,
       "lat": 26.289246,
       "lng": -81.699737
     },
@@ -10806,7 +10824,7 @@
         "Silver": 5529,
         "Red": 4825
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/fox-hollow-golf-club",
       "files": [
         "course.json",
@@ -10829,7 +10847,7 @@
         "fox-hollow-golf-club-17.svg",
         "fox-hollow-golf-club-18.svg"
       ],
-      "bytes": 61817,
+      "bytes": 75617,
       "lat": 28.178653,
       "lng": -82.648651
     },
@@ -11199,7 +11217,7 @@
         "Tee 4": 4302,
         "Tee 5": 3986
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/glen-eagle-golf-country-club",
       "files": [
         "course.json",
@@ -11222,7 +11240,7 @@
         "glen-eagle-golf-country-club-17.svg",
         "glen-eagle-golf-country-club-18.svg"
       ],
-      "bytes": 65667,
+      "bytes": 67388,
       "lat": 26.141511,
       "lng": -81.730984
     },
@@ -12061,7 +12079,7 @@
         "IV": 5470,
         "V": 4870
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/grey-oaks-country-club-estuary-golf-course",
       "files": [
         "course.json",
@@ -12084,7 +12102,7 @@
         "grey-oaks-country-club-estuary-golf-course-17.svg",
         "grey-oaks-country-club-estuary-golf-course-18.svg"
       ],
-      "bytes": 112109,
+      "bytes": 112259,
       "lat": 26.188596,
       "lng": -81.759719
     },
@@ -12110,7 +12128,7 @@
         "IV": 5657,
         "V": 4916
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/grey-oaks-country-club-palm-golf-course",
       "files": [
         "course.json",
@@ -12133,7 +12151,7 @@
         "grey-oaks-country-club-palm-golf-course-17.svg",
         "grey-oaks-country-club-palm-golf-course-18.svg"
       ],
-      "bytes": 104565,
+      "bytes": 106375,
       "lat": 26.188596,
       "lng": -81.759719
     },
@@ -12161,7 +12179,7 @@
         "IV": 5564,
         "V": 4991
       },
-      "version": 11,
+      "version": 12,
       "folder": "courses/grey-oaks-country-club-pine-golf-course",
       "files": [
         "course.json",
@@ -12184,7 +12202,7 @@
         "grey-oaks-country-club-pine-golf-course-17.svg",
         "grey-oaks-country-club-pine-golf-course-18.svg"
       ],
-      "bytes": 97048,
+      "bytes": 102601,
       "lat": 26.188596,
       "lng": -81.759719
     },
@@ -12444,7 +12462,7 @@
         "Red": 5040,
         "Purple": 4907
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/hammock-bay-golf-course",
       "files": [
         "course.json",
@@ -12467,7 +12485,7 @@
         "hammock-bay-golf-course-17.svg",
         "hammock-bay-golf-course-18.svg"
       ],
-      "bytes": 101776,
+      "bytes": 103718,
       "lat": 25.997664,
       "lng": -81.693771
     },
@@ -12934,7 +12952,7 @@
         "Green": 2744,
         "Red": 2393
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/heritage-bay-golf-and-country-club-cypress-course",
       "files": [
         "course.json",
@@ -12948,7 +12966,7 @@
         "heritage-bay-golf-and-country-club-cypress-course-08.svg",
         "heritage-bay-golf-and-country-club-cypress-course-09.svg"
       ],
-      "bytes": 55458,
+      "bytes": 55742,
       "lat": 26.284704,
       "lng": -81.662287
     },
@@ -12972,7 +12990,7 @@
         "Green": 2788,
         "Red": 2439
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/heritage-bay-golf-and-country-club-oak-course",
       "files": [
         "course.json",
@@ -12986,7 +13004,7 @@
         "heritage-bay-golf-and-country-club-oak-course-08.svg",
         "heritage-bay-golf-and-country-club-oak-course-09.svg"
       ],
-      "bytes": 53867,
+      "bytes": 54764,
       "lat": 26.284704,
       "lng": -81.662287
     },
@@ -13010,7 +13028,7 @@
         "Green": 2668,
         "Red": 2322
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/heritage-bay-golf-and-country-club-pine-course",
       "files": [
         "course.json",
@@ -13024,7 +13042,7 @@
         "heritage-bay-golf-and-country-club-pine-course-08.svg",
         "heritage-bay-golf-and-country-club-pine-course-09.svg"
       ],
-      "bytes": 72174,
+      "bytes": 72334,
       "lat": 26.284704,
       "lng": -81.662287
     },
@@ -13221,7 +13239,7 @@
         "Orange": 5484,
         "Red": 5104
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/hernando-oaks-golf-country-club",
       "files": [
         "course.json",
@@ -13231,9 +13249,20 @@
         "hernando-oaks-golf-country-club-04.svg",
         "hernando-oaks-golf-country-club-05.svg",
         "hernando-oaks-golf-country-club-06.svg",
-        "hernando-oaks-golf-country-club-10.svg"
+        "hernando-oaks-golf-country-club-07.svg",
+        "hernando-oaks-golf-country-club-08.svg",
+        "hernando-oaks-golf-country-club-09.svg",
+        "hernando-oaks-golf-country-club-10.svg",
+        "hernando-oaks-golf-country-club-11.svg",
+        "hernando-oaks-golf-country-club-12.svg",
+        "hernando-oaks-golf-country-club-13.svg",
+        "hernando-oaks-golf-country-club-14.svg",
+        "hernando-oaks-golf-country-club-15.svg",
+        "hernando-oaks-golf-country-club-16.svg",
+        "hernando-oaks-golf-country-club-17.svg",
+        "hernando-oaks-golf-country-club-18.svg"
       ],
-      "bytes": 27417,
+      "bytes": 56487,
       "lat": 28.508064,
       "lng": -82.43071
     },
@@ -13592,12 +13621,21 @@
         "White": 2674,
         "Silver": 2494
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/highlands-at-black-diamond-ranch-golf-country-club",
       "files": [
-        "course.json"
+        "course.json",
+        "highlands-at-black-diamond-ranch-golf-country-club-01.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-02.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-03.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-04.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-05.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-06.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-07.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-08.svg",
+        "highlands-at-black-diamond-ranch-golf-country-club-09.svg"
       ],
-      "bytes": 2210,
+      "bytes": 28728,
       "lat": 28.907393,
       "lng": -82.489858
     },
@@ -13738,7 +13776,7 @@
         "Blue": 6003,
         "White": 5571
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/hole-in-the-wall-golf-club",
       "files": [
         "course.json",
@@ -13761,7 +13799,7 @@
         "hole-in-the-wall-golf-club-17.svg",
         "hole-in-the-wall-golf-club-18.svg"
       ],
-      "bytes": 105645,
+      "bytes": 106397,
       "lat": 26.188154,
       "lng": -81.790782
     },
@@ -13819,12 +13857,30 @@
         "Green": 5252,
         "Red": 4973
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/hunters-green-country-club",
       "files": [
-        "course.json"
+        "course.json",
+        "hunters-green-country-club-01.svg",
+        "hunters-green-country-club-02.svg",
+        "hunters-green-country-club-03.svg",
+        "hunters-green-country-club-04.svg",
+        "hunters-green-country-club-05.svg",
+        "hunters-green-country-club-06.svg",
+        "hunters-green-country-club-07.svg",
+        "hunters-green-country-club-08.svg",
+        "hunters-green-country-club-09.svg",
+        "hunters-green-country-club-10.svg",
+        "hunters-green-country-club-11.svg",
+        "hunters-green-country-club-12.svg",
+        "hunters-green-country-club-13.svg",
+        "hunters-green-country-club-14.svg",
+        "hunters-green-country-club-15.svg",
+        "hunters-green-country-club-16.svg",
+        "hunters-green-country-club-17.svg",
+        "hunters-green-country-club-18.svg"
       ],
-      "bytes": 3879,
+      "bytes": 113352,
       "lat": 28.135447,
       "lng": -82.351436
     },
@@ -14566,7 +14622,7 @@
         "III": 5443,
         "IV": 5064
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/island-country-club",
       "files": [
         "course.json",
@@ -14589,7 +14645,7 @@
         "island-country-club-17.svg",
         "island-country-club-18.svg"
       ],
-      "bytes": 167399,
+      "bytes": 165457,
       "lat": 25.94902,
       "lng": -81.711148
     },
@@ -14902,7 +14958,7 @@
         "Green": 5747,
         "Red": 5071
       },
-      "version": 4,
+      "version": 5,
       "folder": "courses/juliette-falls",
       "files": [
         "course.json",
@@ -14925,7 +14981,7 @@
         "juliette-falls-17.svg",
         "juliette-falls-18.svg"
       ],
-      "bytes": 112274,
+      "bytes": 110302,
       "lat": 29.117532,
       "lng": -82.416678
     },
@@ -15146,7 +15202,7 @@
       "yards": {
         "Iii/Iv": 5731
       },
-      "version": 8,
+      "version": 9,
       "folder": "courses/kensington-golf-country-club",
       "files": [
         "course.json",
@@ -15167,7 +15223,7 @@
         "kensington-golf-country-club-17.svg",
         "kensington-golf-country-club-18.svg"
       ],
-      "bytes": 113147,
+      "bytes": 108459,
       "lat": 26.209624,
       "lng": -81.75943
     },
@@ -15895,7 +15951,7 @@
         "Green": 5784,
         "Red": 5184
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/lake-jovita-golf-country-club-north-course",
       "files": [
         "course.json",
@@ -15906,11 +15962,9 @@
         "lake-jovita-golf-country-club-north-course-05.svg",
         "lake-jovita-golf-country-club-north-course-06.svg",
         "lake-jovita-golf-country-club-north-course-07.svg",
-        "lake-jovita-golf-country-club-north-course-08.svg",
         "lake-jovita-golf-country-club-north-course-09.svg",
         "lake-jovita-golf-country-club-north-course-10.svg",
         "lake-jovita-golf-country-club-north-course-11.svg",
-        "lake-jovita-golf-country-club-north-course-12.svg",
         "lake-jovita-golf-country-club-north-course-13.svg",
         "lake-jovita-golf-country-club-north-course-14.svg",
         "lake-jovita-golf-country-club-north-course-15.svg",
@@ -15918,7 +15972,7 @@
         "lake-jovita-golf-country-club-north-course-17.svg",
         "lake-jovita-golf-country-club-north-course-18.svg"
       ],
-      "bytes": 84581,
+      "bytes": 74904,
       "lat": 28.34574,
       "lng": -82.250224
     },
@@ -15942,12 +15996,30 @@
         "Green": 5724,
         "Red": 5145
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/lake-jovita-golf-country-club-south-course",
       "files": [
-        "course.json"
+        "course.json",
+        "lake-jovita-golf-country-club-south-course-01.svg",
+        "lake-jovita-golf-country-club-south-course-02.svg",
+        "lake-jovita-golf-country-club-south-course-03.svg",
+        "lake-jovita-golf-country-club-south-course-04.svg",
+        "lake-jovita-golf-country-club-south-course-05.svg",
+        "lake-jovita-golf-country-club-south-course-06.svg",
+        "lake-jovita-golf-country-club-south-course-07.svg",
+        "lake-jovita-golf-country-club-south-course-08.svg",
+        "lake-jovita-golf-country-club-south-course-09.svg",
+        "lake-jovita-golf-country-club-south-course-10.svg",
+        "lake-jovita-golf-country-club-south-course-11.svg",
+        "lake-jovita-golf-country-club-south-course-12.svg",
+        "lake-jovita-golf-country-club-south-course-13.svg",
+        "lake-jovita-golf-country-club-south-course-14.svg",
+        "lake-jovita-golf-country-club-south-course-15.svg",
+        "lake-jovita-golf-country-club-south-course-16.svg",
+        "lake-jovita-golf-country-club-south-course-17.svg",
+        "lake-jovita-golf-country-club-south-course-18.svg"
       ],
-      "bytes": 3913,
+      "bytes": 70265,
       "lat": 28.34574,
       "lng": -82.250224
     },
@@ -16973,12 +17045,30 @@
         "Gold": 5061,
         "Red": 4386
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/lexington-oaks-golf-club",
       "files": [
-        "course.json"
+        "course.json",
+        "lexington-oaks-golf-club-01.svg",
+        "lexington-oaks-golf-club-02.svg",
+        "lexington-oaks-golf-club-03.svg",
+        "lexington-oaks-golf-club-04.svg",
+        "lexington-oaks-golf-club-05.svg",
+        "lexington-oaks-golf-club-06.svg",
+        "lexington-oaks-golf-club-07.svg",
+        "lexington-oaks-golf-club-08.svg",
+        "lexington-oaks-golf-club-09.svg",
+        "lexington-oaks-golf-club-10.svg",
+        "lexington-oaks-golf-club-11.svg",
+        "lexington-oaks-golf-club-12.svg",
+        "lexington-oaks-golf-club-13.svg",
+        "lexington-oaks-golf-club-14.svg",
+        "lexington-oaks-golf-club-15.svg",
+        "lexington-oaks-golf-club-16.svg",
+        "lexington-oaks-golf-club-17.svg",
+        "lexington-oaks-golf-club-18.svg"
       ],
-      "bytes": 3881,
+      "bytes": 62746,
       "lat": 28.23756,
       "lng": -82.383957
     },
@@ -21720,12 +21810,30 @@
         "Green": 5534,
         "Red": 4941
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/palma-ceia-golf-country-club",
       "files": [
-        "course.json"
+        "course.json",
+        "palma-ceia-golf-country-club-01.svg",
+        "palma-ceia-golf-country-club-02.svg",
+        "palma-ceia-golf-country-club-03.svg",
+        "palma-ceia-golf-country-club-04.svg",
+        "palma-ceia-golf-country-club-05.svg",
+        "palma-ceia-golf-country-club-06.svg",
+        "palma-ceia-golf-country-club-07.svg",
+        "palma-ceia-golf-country-club-08.svg",
+        "palma-ceia-golf-country-club-09.svg",
+        "palma-ceia-golf-country-club-10.svg",
+        "palma-ceia-golf-country-club-11.svg",
+        "palma-ceia-golf-country-club-12.svg",
+        "palma-ceia-golf-country-club-13.svg",
+        "palma-ceia-golf-country-club-14.svg",
+        "palma-ceia-golf-country-club-15.svg",
+        "palma-ceia-golf-country-club-16.svg",
+        "palma-ceia-golf-country-club-17.svg",
+        "palma-ceia-golf-country-club-18.svg"
       ],
-      "bytes": 3493,
+      "bytes": 122462,
       "lat": 27.928247,
       "lng": -82.494494
     },
@@ -23464,7 +23572,7 @@
         "Gold": 5563,
         "Red": 4691
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/plantation-palms-golf-club",
       "files": [
         "course.json",
@@ -23487,7 +23595,7 @@
         "plantation-palms-golf-club-17.svg",
         "plantation-palms-golf-club-18.svg"
       ],
-      "bytes": 71410,
+      "bytes": 83079,
       "lat": 28.206077,
       "lng": -82.42995
     },
@@ -23954,7 +24062,7 @@
         "White": 5351,
         "Silver": 4822
       },
-      "version": 3,
+      "version": 4,
       "folder": "courses/quarry-at-black-diamond-ranch-golf-country-club",
       "files": [
         "course.json",
@@ -23977,7 +24085,7 @@
         "quarry-at-black-diamond-ranch-golf-country-club-17.svg",
         "quarry-at-black-diamond-ranch-golf-country-club-18.svg"
       ],
-      "bytes": 112664,
+      "bytes": 112661,
       "lat": 28.907393,
       "lng": -82.489858
     },
@@ -24030,7 +24138,7 @@
         "White": 5354,
         "Silver": 4983
       },
-      "version": 2,
+      "version": 3,
       "folder": "courses/ranch-at-black-diamond-ranch-golf-country-club",
       "files": [
         "course.json",
@@ -24053,7 +24161,7 @@
         "ranch-at-black-diamond-ranch-golf-country-club-17.svg",
         "ranch-at-black-diamond-ranch-golf-country-club-18.svg"
       ],
-      "bytes": 106573,
+      "bytes": 107694,
       "lat": 28.907393,
       "lng": -82.489858
     },
@@ -24222,7 +24330,7 @@
         "#4": 4955,
         "#5": 4241
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/red-silver-at-foxfire-country-club",
       "files": [
         "course.json",
@@ -24245,7 +24353,7 @@
         "red-silver-at-foxfire-country-club-17.svg",
         "red-silver-at-foxfire-country-club-18.svg"
       ],
-      "bytes": 72795,
+      "bytes": 72639,
       "lat": 26.145474,
       "lng": -81.747373
     },
@@ -25123,12 +25231,30 @@
         "White": 5882,
         "Red": 5064
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/rosedale-golf-country-club",
       "files": [
-        "course.json"
+        "course.json",
+        "rosedale-golf-country-club-01.svg",
+        "rosedale-golf-country-club-02.svg",
+        "rosedale-golf-country-club-03.svg",
+        "rosedale-golf-country-club-04.svg",
+        "rosedale-golf-country-club-05.svg",
+        "rosedale-golf-country-club-06.svg",
+        "rosedale-golf-country-club-07.svg",
+        "rosedale-golf-country-club-08.svg",
+        "rosedale-golf-country-club-09.svg",
+        "rosedale-golf-country-club-10.svg",
+        "rosedale-golf-country-club-11.svg",
+        "rosedale-golf-country-club-12.svg",
+        "rosedale-golf-country-club-13.svg",
+        "rosedale-golf-country-club-14.svg",
+        "rosedale-golf-country-club-15.svg",
+        "rosedale-golf-country-club-16.svg",
+        "rosedale-golf-country-club-17.svg",
+        "rosedale-golf-country-club-18.svg"
       ],
-      "bytes": 3474,
+      "bytes": 83882,
       "lat": 27.447855,
       "lng": -82.452234
     },
@@ -25167,12 +25293,19 @@
       "par": 36,
       "tees": [],
       "yards": {},
-      "version": 1,
+      "version": 2,
       "folder": "courses/rotonda-golf-country-club-long-marsh-the-pine-valley-course",
       "files": [
-        "course.json"
+        "course.json",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-02.svg",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-03.svg",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-04.svg",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-05.svg",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-06.svg",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-07.svg",
+        "rotonda-golf-country-club-long-marsh-the-pine-valley-course-09.svg"
       ],
-      "bytes": 1072,
+      "bytes": 25208,
       "lat": 26.883826,
       "lng": -82.293078
     },
@@ -26971,7 +27104,7 @@
         "Green": 5189,
         "Gold": 4285
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/seminole-lake-country-club",
       "files": [
         "course.json",
@@ -26980,6 +27113,7 @@
         "seminole-lake-country-club-03.svg",
         "seminole-lake-country-club-04.svg",
         "seminole-lake-country-club-05.svg",
+        "seminole-lake-country-club-06.svg",
         "seminole-lake-country-club-07.svg",
         "seminole-lake-country-club-08.svg",
         "seminole-lake-country-club-09.svg",
@@ -26993,7 +27127,7 @@
         "seminole-lake-country-club-17.svg",
         "seminole-lake-country-club-18.svg"
       ],
-      "bytes": 83403,
+      "bytes": 89233,
       "lat": 27.827935,
       "lng": -82.763146
     },
@@ -29960,7 +30094,7 @@
         "Red": 4957,
         "Green": 3667
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/tanglewood-golf-and-country-club",
       "files": [
         "course.json",
@@ -29983,7 +30117,7 @@
         "tanglewood-golf-and-country-club-17.svg",
         "tanglewood-golf-and-country-club-18.svg"
       ],
-      "bytes": 77117,
+      "bytes": 77614,
       "lat": 30.650592,
       "lng": -87.078939
     },
@@ -30186,7 +30320,7 @@
         "Red": 5434,
         "Silver": 4846
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/temple-terrace-golf-country-club",
       "files": [
         "course.json",
@@ -30209,7 +30343,7 @@
         "temple-terrace-golf-country-club-17.svg",
         "temple-terrace-golf-country-club-18.svg"
       ],
-      "bytes": 76268,
+      "bytes": 75870,
       "lat": 28.036132,
       "lng": -82.384947
     },
@@ -32430,12 +32564,30 @@
         "Vi M": 4324,
         "Vi W": 4324
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/the-golf-club-at-fiddlers-creek",
       "files": [
-        "course.json"
+        "course.json",
+        "the-golf-club-at-fiddlers-creek-01.svg",
+        "the-golf-club-at-fiddlers-creek-02.svg",
+        "the-golf-club-at-fiddlers-creek-03.svg",
+        "the-golf-club-at-fiddlers-creek-04.svg",
+        "the-golf-club-at-fiddlers-creek-05.svg",
+        "the-golf-club-at-fiddlers-creek-06.svg",
+        "the-golf-club-at-fiddlers-creek-07.svg",
+        "the-golf-club-at-fiddlers-creek-08.svg",
+        "the-golf-club-at-fiddlers-creek-09.svg",
+        "the-golf-club-at-fiddlers-creek-10.svg",
+        "the-golf-club-at-fiddlers-creek-11.svg",
+        "the-golf-club-at-fiddlers-creek-12.svg",
+        "the-golf-club-at-fiddlers-creek-13.svg",
+        "the-golf-club-at-fiddlers-creek-14.svg",
+        "the-golf-club-at-fiddlers-creek-15.svg",
+        "the-golf-club-at-fiddlers-creek-16.svg",
+        "the-golf-club-at-fiddlers-creek-17.svg",
+        "the-golf-club-at-fiddlers-creek-18.svg"
       ],
-      "bytes": 8442,
+      "bytes": 102126,
       "lat": 26.019821,
       "lng": -81.657202
     },
@@ -32541,7 +32693,7 @@
         "Yellow": 5482,
         "Green": 4739
       },
-      "version": 5,
+      "version": 6,
       "folder": "courses/the-golf-club-of-cypress-creek",
       "files": [
         "course.json",
@@ -32564,7 +32716,7 @@
         "the-golf-club-of-cypress-creek-17.svg",
         "the-golf-club-of-cypress-creek-18.svg"
       ],
-      "bytes": 111833,
+      "bytes": 109790,
       "lat": 27.724895,
       "lng": -82.378483
     },
@@ -32648,7 +32800,7 @@
         "Gold": 5091,
         "Quartz": 4749
       },
-      "version": 9,
+      "version": 10,
       "folder": "courses/the-golf-lodge-at-the-quarry",
       "files": [
         "course.json",
@@ -32671,7 +32823,7 @@
         "the-golf-lodge-at-the-quarry-17.svg",
         "the-golf-lodge-at-the-quarry-18.svg"
       ],
-      "bytes": 107339,
+      "bytes": 107600,
       "lat": 26.27864,
       "lng": -81.677213
     },
@@ -33731,7 +33883,7 @@
         "Red": 4984,
         "Purple": 4821
       },
-      "version": 6,
+      "version": 7,
       "folder": "courses/the-rookery-at-marco",
       "files": [
         "course.json",
@@ -33754,7 +33906,7 @@
         "the-rookery-at-marco-17.svg",
         "the-rookery-at-marco-18.svg"
       ],
-      "bytes": 112369,
+      "bytes": 112691,
       "lat": 26.023536,
       "lng": -81.677266
     },
@@ -35777,12 +35929,19 @@
       "par": 35,
       "tees": [],
       "yards": {},
-      "version": 1,
+      "version": 2,
       "folder": "courses/valley-pines-golf-club",
       "files": [
-        "course.json"
+        "course.json",
+        "valley-pines-golf-club-02.svg",
+        "valley-pines-golf-club-03.svg",
+        "valley-pines-golf-club-04.svg",
+        "valley-pines-golf-club-05.svg",
+        "valley-pines-golf-club-06.svg",
+        "valley-pines-golf-club-07.svg",
+        "valley-pines-golf-club-09.svg"
       ],
-      "bytes": 993,
+      "bytes": 24870,
       "lat": 26.883826,
       "lng": -82.293078
     },
@@ -36200,12 +36359,30 @@
         "Red": 4782,
         "Orange": 3961
       },
-      "version": 1,
+      "version": 2,
       "folder": "courses/waterlefe-golf-river-club",
       "files": [
-        "course.json"
+        "course.json",
+        "waterlefe-golf-river-club-01.svg",
+        "waterlefe-golf-river-club-02.svg",
+        "waterlefe-golf-river-club-03.svg",
+        "waterlefe-golf-river-club-04.svg",
+        "waterlefe-golf-river-club-05.svg",
+        "waterlefe-golf-river-club-06.svg",
+        "waterlefe-golf-river-club-07.svg",
+        "waterlefe-golf-river-club-08.svg",
+        "waterlefe-golf-river-club-09.svg",
+        "waterlefe-golf-river-club-10.svg",
+        "waterlefe-golf-river-club-11.svg",
+        "waterlefe-golf-river-club-12.svg",
+        "waterlefe-golf-river-club-13.svg",
+        "waterlefe-golf-river-club-14.svg",
+        "waterlefe-golf-river-club-15.svg",
+        "waterlefe-golf-river-club-16.svg",
+        "waterlefe-golf-river-club-17.svg",
+        "waterlefe-golf-river-club-18.svg"
       ],
-      "bytes": 5604,
+      "bytes": 70068,
       "lat": 27.51523,
       "lng": -82.441954
     },
@@ -37208,7 +37385,7 @@
         "Orange": 5440,
         "Green": 5002
       },
-      "version": 7,
+      "version": 8,
       "folder": "courses/wilderness-country-club",
       "files": [
         "course.json",
@@ -37231,7 +37408,7 @@
         "wilderness-country-club-17.svg",
         "wilderness-country-club-18.svg"
       ],
-      "bytes": 77713,
+      "bytes": 77757,
       "lat": 26.179899,
       "lng": -81.787913
     },
